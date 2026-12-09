@@ -93,6 +93,7 @@ class HomeFragment : BaseFragment(null) {
                     .take(10)
 
                 recentContainer.removeAllViews()
+                recentContainer.post { recentContainer.parent?.let { (it as? android.widget.HorizontalScrollView)?.scrollTo(0, 0) } }
                 emptyState.visibility = if (recentSongs.isEmpty()) View.VISIBLE else View.GONE
                 recentContainer.visibility = if (recentSongs.isEmpty()) View.GONE else View.VISIBLE
 
@@ -116,7 +117,7 @@ class HomeFragment : BaseFragment(null) {
                     }
                     glassSurface.outlineProvider = ViewOutlineProvider.BACKGROUND
                     glassSurface.clipToOutline = true
-                    glassSurface.setupWith(blurTarget).setBlurRadius(18f)
+                    glassSurface.setupWith(blurTarget).setBlurRadius(16f)
 
                     val title = card.findViewById<TextView>(R.id.home_recent_title)
                     val artist = card.findViewById<TextView>(R.id.home_recent_artist)

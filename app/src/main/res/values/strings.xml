@@ -14,9 +14,10 @@
     <string name="app_name">Nova Music</string>
     <string name="home_tab">Home</string>
     <string name="home_eyebrow">NOVA MUSIC</string>
-    <string name="home_headline">Your music\nYour space</string>
-    <string name="home_subtitle">All your music, organized and ready to play offline</string>
+    <string name="home_headline">Your sound\nstarts here</string>
+    <string name="home_subtitle">Everything you love, stored on this device</string>
     <string name="home_browse_music">Browse music</string>
+    <string name="home_quick_access">Quick access</string>
     <string name="home_your_library">Your library</string>
     <string name="home_recently_added">Recently added</string>
     <string name="home_see_all">See all</string>
