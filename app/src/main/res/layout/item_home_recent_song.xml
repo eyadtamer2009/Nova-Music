@@ -2,9 +2,9 @@
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="156dp"
-    android:layout_height="210dp"
-    android:layout_marginEnd="12dp"
+    android:layout_width="184dp"
+    android:layout_height="224dp"
+    android:layout_marginEnd="14dp"
     android:clickable="true"
     android:focusable="true"
     app:cardBackgroundColor="?attr/colorSurfaceContainer"
@@ -34,14 +34,14 @@
         <eightbitlab.com.blurview.BlurView
             android:id="@+id/home_recent_glass"
             android:layout_width="match_parent"
-            android:layout_height="82dp"
+            android:layout_height="76dp"
             android:layout_gravity="bottom"
             android:clipToOutline="true"
             android:paddingStart="11dp"
             android:paddingTop="9dp"
             android:paddingEnd="11dp"
             android:paddingBottom="9dp"
-            app:blurOverlayColor="#99101A2E">
+            app:blurOverlayColor="#66101A2E">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -54,7 +54,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
-                    android:maxLines="1"
+                    android:maxLines="2"
                     android:textColor="#FFF5F0"
                     android:textSize="14sp"
                     android:textStyle="bold"
