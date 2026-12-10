@@ -29,10 +29,14 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-        with:
-          packages: platform-tools
+      # GitHub-hosted Ubuntu runners already include the Android SDK.
+      # Avoid setup-android: its legacy "tools" package resolution caused
+      # the previous workflow failure.
+      - name: Verify Android SDK
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          test -d "$ANDROID_HOME/platform-tools"
+          test -x "$ANDROID_HOME/platform-tools/adb"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
