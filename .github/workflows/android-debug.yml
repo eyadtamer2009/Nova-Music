@@ -3,6 +3,8 @@ name: Android Debug Build
 on:
   pull_request:
     branches: [beta]
+  push:
+    branches: [feature/home-redesign-pass-1]
   workflow_dispatch:
 
 permissions:
